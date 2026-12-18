@@ -5,10 +5,10 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Evergreen, Apartments in Faisal Town, F18 Islamabad</title>
-<meta name="description" content="Studio to 4-bed apartments in Faisal Town Phase 1, F-18 Islamabad. 25% down payment, 72 monthly instalments, 10 minutes from Islamabad International Airport.">
+<meta name="description" content="Studio to 4 bed apartments in Faisal Town Phase 1, F18 Islamabad. 25% down payment, 72 monthly instalments, 10 minutes from Islamabad International Airport.">
 <link rel="icon" href="assets/icons/favicon.ico" sizes="48x48">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="assets/icons/appletouchicon.png">
 <link rel="manifest" href="assets/icons/site.webmanifest">
 <meta name="theme-color" content="#0E2A1F">
 <link rel="preconnect" href="https://api.fontshare.com">
@@ -529,8 +529,12 @@ a,button{touch-action:manipulation}
 .hero-side .lead{max-width:none}
 .hero-cta{display:flex;flex-wrap:wrap;gap:10px}
 .hero-cta .btn{height:50px}
-.btn-wa{padding:0 22px;gap:9px}
-.btn-wa svg{width:18px;height:18px;fill:var(--forest)}
+.btn-wa{padding:0 6px 0 20px;gap:10px}
+.btn-wa .dot-wa{width:36px;height:36px;border-radius:50%;background:var(--forest);display:grid;place-items:center}
+.btn-wa .dot-wa svg{width:19px;height:19px;fill:#fff;display:block}
+.btn-wa:hover .dot{transform:none}
+.hero-cta .btn-dark{padding:0 6px 0 20px}
+.hero-cta .btn-dark .dot{width:36px;height:36px}
 .btn-light:hover{border-color:var(--deep)}
 .btn-dark:hover{background:var(--forest)}
 .proof{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--ink-2)}
@@ -598,6 +602,13 @@ a,button{touch-action:manipulation}
 
 /* demo label for the public preview */
 .demo-strip{background:var(--deep);color:var(--gold-2);font-size:12.5px;letter-spacing:.04em;text-align:center;padding:8px 16px;line-height:1.3}
+.nav-links a{white-space:nowrap}
+@media (max-width:1024px){
+  .nav-links{display:none}
+  .nav .wrap{grid-template-columns:auto 1fr}
+  .nav .logo{order:-1}
+  .burger{display:block}
+}
 </style>
 </head>
 <body>
@@ -612,7 +623,7 @@ a,button{touch-action:manipulation}
       <a href="#location">Location</a>
       <a href="#journey">How we build</a>
     </nav>
-    <a href="#" class="logo" aria-label="Evergreen home"><img src="assets/logo-small-deep.svg" alt="Evergreen" width="165" height="22"></a>
+    <a href="#" class="logo" aria-label="Evergreen home"><img src="assets/logosmalldeep.svg" alt="Evergreen" width="165" height="22"></a>
     <div class="nav-cta">
       <a href="#contact" class="btn btn-light">Book a visit</a>
       <a href="#plan" class="btn btn-gold">Prices</a>
@@ -625,13 +636,13 @@ a,button{touch-action:manipulation}
 
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
   <div class="sheet-top">
-    <img src="assets/logo-gold.svg" alt="Evergreen" width="150" height="21">
+    <img src="assets/logogold.svg" alt="Evergreen" width="150" height="21">
     <button class="sheet-close" id="sheetClose" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <nav class="sheet-links" aria-label="Mobile">
     <a href="#projects"><span>Projects</span><small>Canopy · Terra · Willow</small></a>
     <a href="#plan"><span>Payment plan</span><small>25% down, 72 months</small></a>
-    <a href="#location"><span>Location</span><small>Faisal Town Phase 1, F-18</small></a>
+    <a href="#location"><span>Location</span><small>Faisal Town Phase 1, F18</small></a>
     <a href="#journey"><span>How we build</span><small>From land to keys</small></a>
     <a href="#contact"><span>Book a site visit</span><small>We call back within a day</small></a>
   </nav>
@@ -651,7 +662,7 @@ a,button{touch-action:manipulation}
         <p class="lead">Studio to four bedroom apartments in Faisal Town Phase 1, F18 Islamabad, planned around light and greenery. 25% down, the rest over six years.</p>
         <div class="hero-cta">
           <a href="#plan" class="btn btn-dark">See prices &amp; plans <span class="dot" aria-hidden="true">→</span></a>
-          <a href="https://wa.me/923476974869" target="_blank" rel="noopener" class="btn btn-light btn-wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5Zm0 1.8a7.7 7.7 0 1 1-3.9 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3Zm-3 3.6c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.3s1 2.7 1.2 2.9c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.6.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5.3-.5v-.5l-.8-2c-.2-.5-.4-.5-.6-.5H9Z"/></svg>WhatsApp us</a>
+          <a href="https://wa.me/923476974869" target="_blank" rel="noopener" class="btn btn-light btn-wa">WhatsApp us <span class="dot dot-wa" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5Zm0 1.8a7.7 7.7 0 1 1-3.9 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3Zm-3 3.6c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.3s1 2.7 1.2 2.9c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.6.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5.3-.5v-.5l-.8-2c-.2-.5-.4-.5-.6-.5H9Z"/></svg></span></a>
         </div>
         <ul class="proof" aria-label="The Evergreen promise">
           <li>Approved land</li>
@@ -952,14 +963,14 @@ a,button{touch-action:manipulation}
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <a href="#" class="logo" aria-label="Evergreen home"><img src="assets/logo-tagline-gold.svg" alt="Evergreen Developments" width="226" height="51"></a>
+        <a href="#" class="logo" aria-label="Evergreen home"><img src="assets/logotaglinegold.svg" alt="Evergreen Developments" width="226" height="51"></a>
         <p>Apartments in Faisal Town, F18 Islamabad, built to grow in value and in life.</p>
       </div>
       <div><h2 class="fh">Projects</h2><ul><li><a href="#projects">Canopy Residences</a></li><li><a href="#projects">Terra Heights</a></li><li><a href="#projects">Willow Lofts</a></li></ul></div>
       <div><h2 class="fh">Buyers</h2><ul><li><a href="#plan">Payment plan</a></li><li><a href="#location">Location</a></li><li><a href="#journey">How we build</a></li></ul></div>
       <div><h2 class="fh">Sales office</h2><ul><li>Faisal Town Phase 1, F18, Islamabad</li><li><a href="tel:+923476974869">0347 6974869</a></li><li>Mon to Sat · 10am to 7pm</li></ul></div>
     </div>
-    <img class="wordmark" src="assets/logo-gold.svg" alt="" aria-hidden="true" loading="lazy" width="718" height="100">
+    <img class="wordmark" src="assets/logogold.svg" alt="" aria-hidden="true" loading="lazy" width="718" height="100">
     <div class="fbottom"><span>© 2026 Evergreen Developments</span><span>Prices indicative · Privacy · Terms</span></div>
   </div>
 </footer>
@@ -971,7 +982,7 @@ a,button{touch-action:manipulation}
     <span class="promo-tag">December prelaunch offer</span>
   </div>
   <div class="promo-body">
-    <img class="promo-logo" src="assets/logo-small-deep.svg" alt="Evergreen" width="120" height="16">
+    <img class="promo-logo" src="assets/logosmalldeep.svg" alt="Evergreen" width="120" height="16">
     <h2 id="promoTitle" tabindex="-1" autofocus>Book Willow Lofts with just 15% down</h2>
     <p>3 bed lofts and 4 bed penthouses in Faisal Town Phase 1, F18, from PKR 2.63 crore. Offer for bookings made before 31 December.</p>
     <ul class="promo-facts">
